@@ -1,0 +1,105 @@
+:root {
+    --section-padding: 16px;
+    --card-padding: 24px;
+    --footer-padding: 32px;
+    --button-padding: 12px;
+    --heading-size: 35px;
+    --paragraph-size: 15px;
+    --background-color: #0d0404;
+    --section-color: #1f1414;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.page {
+    width: 100%;
+    height: fit-content;
+    padding: var(--section-padding);
+    background-color: var(--background-color);
+}
+
+nav {
+    width: 100%;
+    height: 100px;
+}
+
+.nav-bar {
+    width: 100%;
+    height: 100%;
+    padding: var(--section-padding);
+    background-color: var(--section-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    width: 80px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.menu-bar {
+    background-color: white;
+    width: 100%;
+    height: 20%;
+    border-radius: 18px;
+}
+
+.glow{
+    box-shadow:
+    0 0 15px white;
+    filter: brightness(1.2);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    color: white;
+    font-size: var(--paragraph-size);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 550;
+    transition: all 1s ease;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    padding: var(--button-padding);
+}
+
+.for-main-input {
+    width: 250px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-input {
+    padding: var(--button-padding);
+    width: 100%;
+    height: 75%;
+    border-radius: 32px;
+    transition: all 1s ease;
+    transform: translate(0);
+}
+
+.inputExpand {
+}
